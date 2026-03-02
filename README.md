@@ -63,6 +63,7 @@ Cloudinary (image storage)
 JWT Authentication
 
 📂 Project Structure
+```
 AURA-CLOTHING/
 │
 ├── backend/
@@ -95,6 +96,7 @@ AURA-CLOTHING/
 │
 ├── .gitignore
 └── README.md
+```
 ⚡ Getting Started
 
 1️⃣ Clone Repository
